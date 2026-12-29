@@ -6,14 +6,14 @@
   "neoforgeVersion": "21.1.268",
   "changelog": "Initial Create Aero :3 modpack manifest (72 mods, including server-side Zombie Nautilus Jockey Fix).",
   "updater": {
-    "version": "1.3.1",
-    "filename": "modpack-updater-1.3.1.jar",
-    "sha512": "3c9a18ed3f317e0ff4c3a485e96dd50de2bc7e166cad77c5d667374dffbe8e41cc04f7d8bfd2b61681803a1861556fbafbcd9caecd751768e638cc96bfecae02",
-    "sha1": "6e27a5411cd571f2bc137b2f02c649ac4fd7a5c9",
-    "size": 142812,
+    "version": "1.4.0",
+    "filename": "modpack-updater-1.4.0.jar",
+    "sha512": "08a84a296a58be2fb2be5ec30d5132f2250168a0f451da7820ad6b17ce0cdc84163be7634a19f63a9a69df356be77c983cb188064a1ca3bb38ed2d959a2fc8e6",
+    "sha1": "84373e304fcb8f166a22993aad9febcf466b0abd",
+    "size": 175867,
     "download": {
       "type": "repo_relative",
-      "path": "updater/modpack-updater-1.3.1.jar",
+      "path": "updater/modpack-updater-1.4.0.jar",
       "source": "repo-jar"
     }
   },

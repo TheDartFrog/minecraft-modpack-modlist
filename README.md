@@ -2,7 +2,7 @@
 
 Live repository for **Create Aero :3** (`Minecraft 1.21.1` / `NeoForge 21.1.268`):
 - **Manifest URL:** `https://raw.githubusercontent.com/TheDartFrog/minecraft-modpack-modlist/main/manifest.json`
-- **Drop-In Updater JAR:** [`updater/`](updater/) *(download `modpack-updater-1.3.1.jar` and place it in your `mods/` folder)*
+- **Drop-In Updater JAR:** [`updater/`](updater/) *(download `modpack-updater-1.4.0.jar` and place it in your `mods/` folder)*
 
 ## Player & Server Setup
 
@@ -23,7 +23,7 @@ Live repository for **Create Aero :3** (`Minecraft 1.21.1` / `NeoForge 21.1.268`
    ```
 4. Commit and push `pack-repo/` to `main`.
    - **Clients** see the update prompt on their next launch and download changes *before* NeoForge loads mods (zero restart needed).
-   - **Dedicated Server** broadcasts an in-chat update alert while running and syncs `both + server` mods automatically on its next boot.
+   - **Dedicated Server** detects server-side modpack updates in the background, pre-downloads verified `both + server` mods, warns players in chat, and cleanly stops after 15 seconds so the host service restarts it automatically (client-only mod updates do not restart the server).
 
 ## Publishing an Updater Self-Update
 
