@@ -1,9 +1,9 @@
 {
   "packName": "Create Aero :3",
-  "packVersion": "1.0.0",
+  "packVersion": "1.1.0",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.268",
-  "changelog": "Initial Create Aero :3 modpack manifest (72 mods, including server-side Zombie Nautilus Jockey Fix).",
+  "changelog": "Added 30 mods (Cataclysm, Mowzie's Mobs, Supplementaries, Silent Gear, Productive Metalworks, Waystones, Simply Swords, Exposure, Paragliders, dungeons & optimization mods) and updated 12 existing mods while preserving all previous client optional mods.",
   "mods": {
     "sodium": {
       "side": "client",
@@ -164,6 +164,95 @@
       "description": "Disables chat cryptographic signing indicators and report prompts.",
       "descriptions": {
         "pl_pl": "Wyłącza wskaźniki podpisywania czatu i monity o zgłaszaniu wiadomości."
+      }
+    },
+    "controlling": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "QoL & Inventory",
+      "description": "Adds a search bar and conflict filter to the Key Binds menu.",
+      "descriptions": {
+        "pl_pl": "Dodaje pasek wyszukiwania i filtr konfliktów w menu przypisań klawiszy."
+      }
+    },
+    "searchables": {
+      "side": "client",
+      "optional": false
+    },
+    "simplytooltips": {
+      "side": "client",
+      "optional": false
+    },
+    "entity_texture_features": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Visuals & Shaders",
+      "description": "Adds OptiFine-style custom, random, and emissive entity textures (required for EMF).",
+      "descriptions": {
+        "pl_pl": "Obsługa niestandardowych, losowych i świecących tekstur mobów w stylu OptiFine (wymagane dla EMF)."
+      }
+    },
+    "entity_model_features": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Visuals & Shaders",
+      "description": "Adds OptiFine-style Custom Entity Model (CEM) support for resource packs (requires ETF).",
+      "descriptions": {
+        "pl_pl": "Obsługa niestandardowych modeli mobów (CEM) w stylu OptiFine dla paczek zasobów (wymaga ETF)."
+      },
+      "requires": ["entity_texture_features"]
+    },
+    "entityculling": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Performance & Privacy",
+      "description": "Uses async path-tracing to skip rendering hidden entities and block entities for higher FPS.",
+      "descriptions": {
+        "pl_pl": "Pomija renderowanie niewidocznych mobów i bloków specjalnych w tle, zwiększając FPS."
+      }
+    },
+    "immediatelyfast": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Performance & Privacy",
+      "description": "Speeds up immediate-mode rendering (HUD, text, entities, particles) for better client FPS.",
+      "descriptions": {
+        "pl_pl": "Przyspiesza renderowanie HUD-u, tekstu, mobów i cząsteczek, poprawiając FPS na kliencie."
+      }
+    },
+    "modernfix": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Performance & Privacy",
+      "description": "All-in-one memory, startup time, and bugfix optimization mod.",
+      "descriptions": {
+        "pl_pl": "Kompleksowy mod optymalizujący pamięć RAM, czas uruchamiania i poprawiający błędy."
+      }
+    },
+    "productivemetalworks": {
+      "name": "Productive Metalworks",
+      "side": "both",
+      "optional": false,
+      "download": {
+        "type": "direct",
+        "url": "https://edge.forgecdn.net/files/8558/526/productivemetalworks-1.21.1-1.15.1.jar",
+        "source": "curseforge-cdn"
+      }
+    },
+    "sgearmetalworks": {
+      "name": "Silent Gear Metalworks",
+      "side": "both",
+      "optional": false,
+      "download": {
+        "type": "direct",
+        "url": "https://edge.forgecdn.net/files/7897/500/sgearmetalworks-1.21.1-1.5.0.jar",
+        "source": "curseforge-cdn"
       }
     },
     "oc2r": {
