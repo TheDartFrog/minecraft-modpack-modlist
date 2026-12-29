@@ -1,9 +1,9 @@
 {
   "packName": "Create Aero :3",
-  "packVersion": "1.1.0",
+  "packVersion": "1.1.1",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.268",
-  "changelog": "Added 30 mods (Cataclysm, Mowzie's Mobs, Supplementaries, Silent Gear, Productive Metalworks, Waystones, Simply Swords, Exposure, Paragliders, dungeons & optimization mods) and updated 12 existing mods while preserving all previous client optional mods.",
+  "changelog": "Restored Terralith to 2.6.2 (Lithostitched-native 1.21.1 build) so new chunks continue generating Terralith biomes cleanly.",
   "mods": {
     "sodium": {
       "side": "client",

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packName": "Create Aero :3",
-  "packVersion": "1.1.0",
+  "packVersion": "1.1.1",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.268",
-  "changelog": "Added 30 mods (Cataclysm, Mowzie's Mobs, Supplementaries, Silent Gear, Productive Metalworks, Waystones, Simply Swords, Exposure, Paragliders, dungeons & optimization mods) and updated 12 existing mods while preserving all previous client optional mods.",
+  "changelog": "Restored Terralith to 2.6.2 (Lithostitched-native 1.21.1 build) so new chunks continue generating Terralith biomes cleanly.",
   "updater": {
     "version": "1.4.0",
     "filename": "modpack-updater-1.4.0.jar",
@@ -1803,20 +1803,20 @@
     {
       "id": "terralith",
       "name": "Terralith",
-      "filename": "Terralith_1.21.x_v2.5.8.jar",
-      "version": "2.5.8",
+      "filename": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "version": "2.6.2",
       "side": "both",
       "optional": false,
       "defaultEnabled": true,
-      "sha512": "f862ed5435ce4c11a97d2ea5c40eee9f817c908f3223b5fd3e3fff0562a55111d7429dc73a2f1ca0b1af7b1ff6fa0470ed6efebb5de13336c40bb70fb357dd60",
-      "sha1": "bee0cfb1a8cd4bf3d96bccea224fb45d74de9085",
-      "size": 3115385,
+      "sha512": "35298f1682567f63dc16658b04cee5498b30819f1c05f9712b4480d7f5eb17059db3b13ab14f81a05fe257149d11ced2cce2030d3727c1747edd8657c53e2a85",
+      "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224",
+      "size": 2814865,
       "download": {
         "type": "direct",
-        "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/MuJMtPGQ/Terralith_1.21.x_v2.5.8.jar",
+        "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar",
         "source": "modrinth",
         "projectId": "8oi3bsk5",
-        "versionId": "MuJMtPGQ"
+        "versionId": "IY93YaEe"
       }
     },
     {
