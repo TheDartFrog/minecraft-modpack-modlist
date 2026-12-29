@@ -1,0 +1,1406 @@
+{
+  "schemaVersion": 1,
+  "packName": "Create Aero :3",
+  "packVersion": "1.0.0",
+  "minecraftVersion": "1.21.1",
+  "neoforgeVersion": "21.1.268",
+  "changelog": "Initial Create Aero :3 modpack manifest (72 mods, including server-side Zombie Nautilus Jockey Fix).",
+  "mods": [
+    {
+      "id": "aeronautics_bundled",
+      "name": "Create Aeronautics",
+      "filename": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "version": "1.3.3+mc1.21.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "e28026fd6447b997f2c9b81c1d939094cf26c5c8572c6194b65282106f17257729efaecec670d0f2c84c6d7b2160102b08abb4e5822cf0fc01a4f4c74e5640a8",
+      "sha1": "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
+      "size": 33133981,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+        "source": "modrinth",
+        "projectId": "oWaK0Q19",
+        "versionId": "demX2roU"
+      }
+    },
+    {
+      "id": "aeroportals",
+      "name": "AeroPortals",
+      "filename": "aeroportals-1.21.1-1.4.1.jar",
+      "version": "1.4.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "12f72531556dafcfc398fd456134ebf86d2088639d401d1beb97dc99f87fc8229dec3fb37bd84cde223473f7e7c01f1b06ea53e599693700ccde007c3a174259",
+      "sha1": "193449ca13cf0944c5d818a9b3e19ea2c20fb7e6",
+      "size": 380924,
+      "download": {
+        "type": "repo_relative",
+        "path": "jars/aeroportals-1.21.1-1.4.1.jar",
+        "source": "repo-jar"
+      }
+    },
+    {
+      "id": "aether",
+      "name": "The Aether",
+      "filename": "aether-1.21.1-1.5.10-neoforge.jar",
+      "version": "1.21.1-1.5.10-neoforge",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "4b004daed6d09362646e204f068dee28e80523e705e862778036c492775672071ca9cc95f9574a842f34d2e058b46138c6154c6a2f251dcdad7a8803907dad46",
+      "sha1": "7554b1dd391b8dd06a810918ec705d0493f693eb",
+      "size": 40223909,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/K5X5qMwG/aether-1.21.1-1.5.10-neoforge.jar",
+        "source": "modrinth",
+        "projectId": "YhmgMVyu",
+        "versionId": "K5X5qMwG"
+      }
+    },
+    {
+      "id": "aethersdelight",
+      "name": "Aether's Delight",
+      "filename": "aethersdelight-0.1.4.2-1.21.1.jar",
+      "version": "0.1.4.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "8e5a29a71751c5eaa0957de11d54b8ca78e43d6ba8516747998ea82c8d72a03898bef62737009b6e15ab7cf364fd732262afd8f5705ba44562445412763e5e5b",
+      "sha1": "c8c67d843703ae478786b7ae450de0de7691900a",
+      "size": 456981,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/XUztKPS9/versions/l6fgFjUf/aethersdelight-0.1.4.2-1.21.1.jar",
+        "source": "modrinth",
+        "projectId": "XUztKPS9",
+        "versionId": "l6fgFjUf"
+      }
+    },
+    {
+      "id": "altered_aether",
+      "name": "Altered Aether",
+      "filename": "altered_aether-1.5.2.jar",
+      "version": "1.5.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "60334afc51ca3a276b6831b79a57a16e21c9ac63614c099e0effc9ec9ba0a26ed8fb46cb1df5bb322c5a3bb53237a345926a8e73617caa921487b14d4622d06b",
+      "sha1": "66ccc04a22edb4154a04526750e04692545f4aab",
+      "size": 3886853,
+      "download": {
+        "type": "repo_relative",
+        "path": "jars/altered_aether-1.5.2.jar",
+        "source": "repo-jar"
+      }
+    },
+    {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "version": "3.0.9+mc1.21",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937",
+      "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+      "size": 75804,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
+        "source": "modrinth",
+        "projectId": "EsAfCjCV",
+        "versionId": "uAKA6Laj"
+      },
+      "category": "Maps & HUD",
+      "description": "Displays food saturation, exhaustion, and restored hunger on the HUD."
+    },
+    {
+      "id": "architectury",
+      "name": "Architectury API",
+      "filename": "architectury-13.0.12-neoforge.jar",
+      "version": "13.0.12+neoforge",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f",
+      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+      "size": 584731,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+        "source": "modrinth",
+        "projectId": "lhGA9TYQ",
+        "versionId": "xGfBrBzj"
+      }
+    },
+    {
+      "id": "badpackets",
+      "name": "bad packets",
+      "filename": "badpackets-neo-0.8.2.jar",
+      "version": "neo-0.8.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "9f09fbb8fe9d98b3813bee81695f7eb36521deb94bd7804e6e96b130038425c7b2e1ae2072eeb8e8d70bf424a28468b63180dbf4136c0117d7cc607afc9ec421",
+      "sha1": "6a29963a30afd7fa8993b97e4f870460b3f51323",
+      "size": 54641,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/ftdbN0KK/versions/RNyYl9M3/badpackets-neo-0.8.2.jar",
+        "source": "modrinth",
+        "projectId": "ftdbN0KK",
+        "versionId": "RNyYl9M3"
+      }
+    },
+    {
+      "id": "bclib",
+      "name": "BCLib: New Dawn",
+      "filename": "bclib-21.0.35.jar",
+      "version": "21.0.35",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "fa0e7d0699ab6c7462dcc59553604e6af3176dca00999e643954c8b8a8a186811349b2ced9f2fb3f18129e2ac733a4a76dd668a525d1af7542a4f580d5d6a1e1",
+      "sha1": "80c9cd2365d85b65dc32a751a17a8e15cfe12795",
+      "size": 2178266,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/7bdKEtKC/versions/wuRioe9d/bclib-21.0.35.jar",
+        "source": "modrinth",
+        "projectId": "7bdKEtKC",
+        "versionId": "wuRioe9d"
+      }
+    },
+    {
+      "id": "betterdeserttemples",
+      "name": "YUNG's Better Desert Temples",
+      "filename": "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+      "version": "1.21.1-NeoForge-4.1.5",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "6454c955f75f66104810e967a59ae032ddf1ccc5a854346af6bfba6e44cd456e755cd8feb1e0968be4e9132ea6c5d1cb2126fe5e85d3eb18c8d3ea3c81ffdf9a",
+      "sha1": "90529257dbd92558998c65178294bc7b2fd16a64",
+      "size": 905839,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/XNlO7sBv/versions/GQ9iNWkI/YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+        "source": "modrinth",
+        "projectId": "XNlO7sBv",
+        "versionId": "GQ9iNWkI"
+      }
+    },
+    {
+      "id": "betterdungeons",
+      "name": "YUNG's Better Dungeons",
+      "filename": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "version": "1.21.1-NeoForge-5.1.4",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "40513bacd13fa9860abcab507b1fc09dc51649af4b615ce466e0ec361557f02d35e6e44bea1cc17cb4120805f862aad01394eb185f46611e7be63dfd97f272df",
+      "sha1": "73a660c13063450e555e5e2c015ae24d606b32b4",
+      "size": 782160,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/D6aZn0Em/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+        "source": "modrinth",
+        "projectId": "o1C1Dkj5",
+        "versionId": "D6aZn0Em"
+      }
+    },
+    {
+      "id": "betterend",
+      "name": "BetterEnd: New Dawn",
+      "filename": "BetterEnd-21.0.44.jar",
+      "version": "21.0.44",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "3d072e04b315e5eff7a0c3c6072d07158cbcbf970d455e3f77a4b595a0760f484fd56dd27f8861e6f3233cad6378dbfdfd73aec0eb2d3a28c9c236ac517bb62d",
+      "sha1": "a0a42e1e3b9b618e8b3088291f7bfe4b981dc0d6",
+      "size": 97869041,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/IcERKldh/versions/mwFBZOkD/BetterEnd-21.0.44.jar",
+        "source": "modrinth",
+        "projectId": "IcERKldh",
+        "versionId": "mwFBZOkD"
+      }
+    },
+    {
+      "id": "betterendisland",
+      "name": "YUNG's Better End Island",
+      "filename": "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+      "version": "1.21.1-NeoForge-3.1.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "02923a1a97eb81ec13d69bdc6b7e8b36dfb9e6f1a98adfcf103707ec3afde35831ccd4b210e9b3a9c7662541c38ea593a3d94c12171b4072ea7feafa75c95f96",
+      "sha1": "832f2c17425debe74a9f267f4136f1a0f0221d19",
+      "size": 398130,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/2BwBOmBQ/versions/I52NZ1qK/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+        "source": "modrinth",
+        "projectId": "2BwBOmBQ",
+        "versionId": "I52NZ1qK"
+      }
+    },
+    {
+      "id": "betterfortresses",
+      "name": "YUNG's Better Nether Fortresses",
+      "filename": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "version": "1.21.1-NeoForge-3.1.5",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "18b461298d3df1215fa3b4d2c0cb2ef1c7ed76701d8a0bb140277b21923e31abd939f0fd9b400c5bd676d739f1cda31c43b4dc753f9187251542223f3424d336",
+      "sha1": "4061ece2141475227646649046fc14c2da505922",
+      "size": 609639,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/iopJiJQp/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+        "source": "modrinth",
+        "projectId": "Z2mXHnxP",
+        "versionId": "iopJiJQp"
+      }
+    },
+    {
+      "id": "betterjungletemples",
+      "name": "YUNG's Better Jungle Temples",
+      "filename": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "version": "1.21.1-NeoForge-3.1.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "eca4233e874a55886c63d2111b8685d479771d3627bad2922582e65b78c51ba74733dc4624aabf91f2a2178a940a72d9209ae33eef74e34f84f07d62256709d9",
+      "sha1": "d6b7ce6cf351b09cbd23147ff166c35cfdc572e8",
+      "size": 795839,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/z9Ve58Ih/versions/P00i2hJn/YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+        "source": "modrinth",
+        "projectId": "z9Ve58Ih",
+        "versionId": "P00i2hJn"
+      }
+    },
+    {
+      "id": "bettermineshafts",
+      "name": "YUNG's Better Mineshafts",
+      "filename": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "version": "1.21.1-NeoForge-5.1.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "8b01b386f53feeaa55f0c62697578b82e00501e45e428b2a68df6bda34efb6a4b3b4e3582abf13fe767ebcb61aef9368186f53c03999958bef38f31c41a7f8b2",
+      "sha1": "6a14e1d8201f068ca87ef8333e471c5378955906",
+      "size": 493967,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/Go3nbneL/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+        "source": "modrinth",
+        "projectId": "HjmxVlSr",
+        "versionId": "Go3nbneL"
+      }
+    },
+    {
+      "id": "betteroceanmonuments",
+      "name": "YUNG's Better Ocean Monuments",
+      "filename": "YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+      "version": "1.21.1-NeoForge-4.1.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "77c864da36f1d2173e6460dc335996893a804954b8a5c274173fc95dfdbf437e80d9dce32f6060306a662fc35322566eecf5dfe24e2d3fab79bf7e0ff9fa4db6",
+      "sha1": "fba629defdb92ad99ec4f411895afb6e19555a18",
+      "size": 1025571,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/3dT9sgt4/versions/yFjEcj2g/YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+        "source": "modrinth",
+        "projectId": "3dT9sgt4",
+        "versionId": "yFjEcj2g"
+      }
+    },
+    {
+      "id": "betterstrongholds",
+      "name": "YUNG's Better Strongholds",
+      "filename": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "version": "1.21.1-NeoForge-5.1.3",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "385d67e07f2c67af5ea387d92d92949d8f671e8f99204457b6396dbe987ac3b14c2bff765df5fcbaa68016604f82a1fc6ec5a69c012ca22ad088d1a7c9bc135d",
+      "sha1": "5d06a5850af7c577612d4592706a8e156bbe1cbf",
+      "size": 461244,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/kidLKymU/versions/8U0dIfSM/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+        "source": "modrinth",
+        "projectId": "kidLKymU",
+        "versionId": "8U0dIfSM"
+      }
+    },
+    {
+      "id": "betterwitchhuts",
+      "name": "YUNG's Better Witch Huts",
+      "filename": "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+      "version": "1.21.1-NeoForge-4.1.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "9baa8a1f36a2a36efc3df58ab9347fd9f326b551ad78e3f600ed9d68862c619752ac0770804807efb15a46fcb4d9f6e2baf6a11f622d3ebb6c865662f6c7bcfd",
+      "sha1": "bbf6c91f4a2829c58bc024eaaab821986bc93de6",
+      "size": 174789,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/t5FRdP87/versions/AvedwcIe/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+        "source": "modrinth",
+        "projectId": "t5FRdP87",
+        "versionId": "AvedwcIe"
+      }
+    },
+    {
+      "id": "c2me",
+      "name": "Concurrent Chunk Management Engine (NeoForge)",
+      "filename": "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "version": "0.4.0-alpha.0.124+1.21.1",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "ad5675893a856663659b4d73285d154615e6c1924fef0f52513e3f07895ba474e3629778087aa8ec0edcfd802c21ee773f6483397bde858ff30a2b62887b208b",
+      "sha1": "469497c209e77742a85020845a361851f14d99e2",
+      "size": 3717706,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/COlSi5iR/versions/VACgDPOc/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+        "source": "modrinth",
+        "projectId": "COlSi5iR",
+        "versionId": "VACgDPOc"
+      },
+      "category": "Performance & Privacy",
+      "description": "Multithreaded chunk loading and generation (mainly affects singleplayer/server)."
+    },
+    {
+      "id": "cloth_config",
+      "name": "Cloth Config API",
+      "filename": "cloth-config-15.0.166-neoforge.jar",
+      "version": "15.0.166+neoforge",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "4060291c22073df88e5f79e5f458dc9f3b98ac70d4ea4f13f18bf774a8b18edba7e4c2cb7d9a6ecde28e688164fac9d4e61296f1fc1df28ac80576337392e1ac",
+      "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+      "size": 1164704,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+        "source": "modrinth",
+        "projectId": "9s6osm5g",
+        "versionId": "hKRoaPL6"
+      }
+    },
+    {
+      "id": "create",
+      "name": "Create",
+      "filename": "create-1.21.1-6.0.10.jar",
+      "version": "6.0.10+mc1.21.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
+      "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+      "size": 19123767,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
+        "source": "modrinth",
+        "projectId": "LNytGWDc",
+        "versionId": "UjX6dr61"
+      }
+    },
+    {
+      "id": "createthrusters_bundled",
+      "name": "Create Aeronautics: Gadgets & Gizmos",
+      "filename": "gadgets-and-gizmos-bundled-2.2.3.jar",
+      "version": "2.2.3c",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "ad3f7dd1aa430f01d0a35d4d0afd0241deb53e66140b582a92f30750e390ba97bd373c2af8c9fee66c821928d86daa0d2fb577e2f60b956aab17f8c761e2e412",
+      "sha1": "2c96693e59132561d6b29231a9b8e027add1eb62",
+      "size": 86106400,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/Sza3GgEL/versions/5qRPqMbp/gadgets-and-gizmos-bundled-2.2.3.jar",
+        "source": "modrinth",
+        "projectId": "Sza3GgEL",
+        "versionId": "5qRPqMbp"
+      }
+    },
+    {
+      "id": "creativecore",
+      "name": "CreativeCore",
+      "filename": "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+      "version": "2.13.59",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "4e37c7729a0d01e937a61ef328a851d14d4c397f27419328a50ce5eaa110155fe72a2eb54bc03060ffe735e671b40213996dde4394338de3dfbc2673b533ed86",
+      "sha1": "55c1844b44b0e9aebffddee811429d1d06db2778",
+      "size": 1245678,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Z1K0Wxbf/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+        "source": "modrinth",
+        "projectId": "OsZiaDHq",
+        "versionId": "Z1K0Wxbf"
+      }
+    },
+    {
+      "id": "cristellib",
+      "name": "Cristel Lib",
+      "filename": "cristellib-neoforge-1.21.1-3.1.7.jar",
+      "version": "neoforge-1.21.1-3.1.7",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "6d21ceb6cd91e63a248251ded3812208ed5ea4f36abb11e8c6e16aa119a95b0e714f59ec7689ae1b1248c9831e5e3e63aa681aa7dfa9b220d93741118466cbd6",
+      "sha1": "d250804b7ecea365bc736ec36ec6fc3f933917f1",
+      "size": 583525,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/cl223EMc/versions/Sduz0AWP/cristellib-neoforge-1.21.1-3.1.7.jar",
+        "source": "modrinth",
+        "projectId": "cl223EMc",
+        "versionId": "Sduz0AWP"
+      }
+    },
+    {
+      "id": "crittersandcompanions",
+      "name": "Critters and Companions",
+      "filename": "crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+      "version": "2.7.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "2b1d0ef25172f06d17fcd960da555496253b0086f539cfe40e1560b4932ba918fb9a3da2a017f63a93033f9290cef064801def85359aa4ed7b5277dff76fd3e3",
+      "sha1": "ee830e3e94e401d4d2e4ac8d9e65f2f838e7fbb9",
+      "size": 2100021,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/zEJAY7PW/crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+        "source": "modrinth",
+        "projectId": "Yd4wb5wZ",
+        "versionId": "zEJAY7PW"
+      }
+    },
+    {
+      "id": "deep_aether",
+      "name": "Deep Aether",
+      "filename": "deep_aether-1.21.1-1.1.5.1.jar",
+      "version": "1.21.1-1.1.5.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "f848fee0a8a73d0696bf721753af1b752b067791900a19a949ce9faa0adcf1f03b29f44e5ea945404c4505891b14dadab89009253cd31cc85c241c07fe9c5684",
+      "sha1": "2cffdb08d7cb068186cf0fe766fd937425889af1",
+      "size": 46236011,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/gcHIih5B/versions/MSW5emg8/deep_aether-1.21.1-1.1.5.1.jar",
+        "source": "modrinth",
+        "projectId": "gcHIih5B",
+        "versionId": "MSW5emg8"
+      }
+    },
+    {
+      "id": "distanthorizons",
+      "name": "Distant Horizons",
+      "filename": "DistantHorizons-3.5.0-1.21.1.jar",
+      "version": "3.5.0-1.21.1",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "0d939a77f8431c2c609617633b13c7fd9bc407c2a1c5fd73b8362e55c64705544e7bd2d0944f5c2069fce7cd081f7334f4e5a231cdc5cdaf156b7420e83e130b",
+      "sha1": "796018fcae060183766e11ae803f8064c722b9e3",
+      "size": 30336220,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/tEprc6zx/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+        "source": "modrinth",
+        "projectId": "uCdwusMi",
+        "versionId": "tEprc6zx"
+      },
+      "category": "Visuals & Shaders",
+      "description": "LOD distant terrain rendering far beyond normal render distance. Disable on lower-end PCs if needed."
+    },
+    {
+      "id": "dungeoncrawl",
+      "name": "Dungeon Crawl",
+      "filename": "DungeonCrawl-NeoForge-1.21-2.3.17.jar",
+      "version": "2.3.17",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "5b8b42ef891fc1e79795fc7e707ccdd35423bdfc21917744fabb858af6320588b73e8fbde3db4621571fc417ad01bb350eee03442ae43e0169520983c6a565e9",
+      "sha1": "3abb84c4fcf1229fced0cc5e88fa6e9baa0aa4a7",
+      "size": 738480,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/q0rRg4lH/versions/D7lKpb69/DungeonCrawl-NeoForge-1.21-2.3.17.jar",
+        "source": "modrinth",
+        "projectId": "q0rRg4lH",
+        "versionId": "D7lKpb69"
+      }
+    },
+    {
+      "id": "emi",
+      "name": "EMI",
+      "filename": "emi-1.1.24+1.21.1+neoforge.jar",
+      "version": "1.1.24+1.21.1+neoforge",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd",
+      "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
+      "size": 1111538,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
+        "source": "modrinth",
+        "projectId": "fRiHVvU7",
+        "versionId": "5sIPA1To"
+      },
+      "category": "Maps & HUD",
+      "description": "Recipe & item browser with crafting trees."
+    },
+    {
+      "id": "farmersdelight",
+      "name": "Farmer's Delight",
+      "filename": "FarmersDelight-1.21.1-1.3.4.jar",
+      "version": "1.21.1-1.3.4",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90",
+      "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+      "size": 3160490,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+        "source": "modrinth",
+        "projectId": "R2OftAxM",
+        "versionId": "XTVZDOol"
+      }
+    },
+    {
+      "id": "ferritecore",
+      "name": "FerriteCore",
+      "filename": "ferritecore-7.0.3-neoforge.jar",
+      "version": "7.0.3-neoforge",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
+      "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+      "size": 121559,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+        "source": "modrinth",
+        "projectId": "uXXizFIs",
+        "versionId": "x7kQWVju"
+      },
+      "category": "Performance & Privacy",
+      "description": "Significantly reduces Minecraft RAM usage."
+    },
+    {
+      "id": "geckolib",
+      "name": "Geckolib",
+      "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "version": "4.9.6",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "size": 639024,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+        "source": "modrinth",
+        "projectId": "8BmcQJ2H",
+        "versionId": "k7D9pAsm"
+      }
+    },
+    {
+      "id": "gravestone",
+      "name": "GraveStone Mod",
+      "filename": "gravestone-neoforge-1.21.1-1.0.40.jar",
+      "version": "neoforge-1.21.1-1.0.40",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "5504a222d4085da1898ff6d4dff8eb1821fd14a8caaaac785554277147f984262e63925a411db3f1a34e9c7874652fb6737176bea4c0c3f01243f5eae4ea6eaa",
+      "sha1": "97230b93af34ac6581ed36b0cc98f6b16b06c04e",
+      "size": 322082,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/RYtXKJPr/versions/rMGJpjaM/gravestone-neoforge-1.21.1-1.0.40.jar",
+        "source": "modrinth",
+        "projectId": "RYtXKJPr",
+        "versionId": "rMGJpjaM"
+      }
+    },
+    {
+      "id": "integrated_aether",
+      "name": "Integrated Aether",
+      "filename": "integrated_aether-1.0.2+1.21.1-neoforge.jar",
+      "version": "1.0.2+1.21.1-neoforge",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "4853574cea46867e3f404a82c7c43e3ca0eb9eeab15caec2939f4eb86d0ebeaff9370f8ba7bfdb9c1059fedc227a7f8a4e37ae3cd82cb5339f45e08f937bda91",
+      "sha1": "3c25d66bee7ce6dd6dbfc29f7874a043dd240442",
+      "size": 1718143,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/KGRQZyfd/versions/u2Aa5BdD/integrated_aether-1.0.2%2B1.21.1-neoforge.jar",
+        "source": "modrinth",
+        "projectId": "KGRQZyfd",
+        "versionId": "u2Aa5BdD"
+      }
+    },
+    {
+      "id": "integrated_api",
+      "name": "Integrated API",
+      "filename": "integrated_api-neoforge-1.21.1-1.10.1.jar",
+      "version": "1.10.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "12592aa6048ca00dad61fe5869e6c1ca8e73df90cc4682f9dadf73b63bdda12c1d4fb804065f5af952b0457c95b755fdd8963f20c0e489f835b7076f07cc50d4",
+      "sha1": "01880bf21699d2286ca83543e743a899116af132",
+      "size": 504189,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/V6fKbpBN/versions/wXucvJM3/integrated_api-neoforge-1.21.1-1.10.1.jar",
+        "source": "modrinth",
+        "projectId": "V6fKbpBN",
+        "versionId": "wXucvJM3"
+      }
+    },
+    {
+      "id": "inventorysorter",
+      "name": "Inventory Sorter",
+      "filename": "inventorysorter-1.21.1-1.0.0.jar",
+      "version": "1.0.0",
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "ae7bbf1ed3e9bc15566794bb8d1dc8baaefee4f99aa735c484762246fdd1f5ff78e4989e6a3484759fb9bceb69da33aeeed7bb778a4042bd5bb12c065facfd00",
+      "sha1": "b8f2d6bcb8ae33442af9e49e6029844d608f05a3",
+      "size": 9044,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/xo8nwlx4/versions/Uz31qV9J/inventorysorter-1.21.1-1.0.0.jar",
+        "source": "modrinth",
+        "projectId": "xo8nwlx4",
+        "versionId": "Uz31qV9J"
+      },
+      "category": "QoL & Inventory",
+      "description": "One-click middle-mouse inventory and container sorting."
+    },
+    {
+      "id": "iris",
+      "name": "Iris Shaders",
+      "filename": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "version": "1.8.14-beta.1+1.21.1-neoforge",
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "size": 2540723,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+        "source": "modrinth",
+        "projectId": "YL57xq9U",
+        "versionId": "KduFYu4t"
+      },
+      "category": "Visuals & Shaders",
+      "description": "Shader pack support for Minecraft (requires Sodium).",
+      "requires": [
+        "sodium"
+      ]
+    },
+    {
+      "id": "lambdynlights",
+      "name": "LambDynamicLights - Dynamic Lights",
+      "filename": "lambdynamiclights-4.8.12+1.21.1.jar",
+      "version": "4.8.12+1.21.1",
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948",
+      "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+      "size": 2023379,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+        "source": "modrinth",
+        "projectId": "yBW8D80W",
+        "versionId": "bOIG2u1l"
+      },
+      "category": "Visuals & Shaders",
+      "description": "Dynamic lighting for held torches, lanterns, and glowing entities."
+    },
+    {
+      "id": "lithium",
+      "name": "Lithium",
+      "filename": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "version": "mc1.21.1-0.15.4-neoforge",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "2735da2088b88a8bdcd4ad02a2b6fffbfd3925557cefd4fa54b5477dfb9e582ea7f521300c060f57dff1325dd21bff276b7333363ad3371ed6893e3de9eca9cd",
+      "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
+      "size": 774220,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+        "source": "modrinth",
+        "projectId": "gvQqBUqZ",
+        "versionId": "DDUrRVCA"
+      },
+      "category": "Performance & Privacy",
+      "description": "General game physics, AI, and tick performance optimizations."
+    },
+    {
+      "id": "lithostitched",
+      "name": "Lithostitched",
+      "filename": "lithostitched-1.8.1-neoforge-21.1.jar",
+      "version": "1.8.1-neoforge-21.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57",
+      "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
+      "size": 1023751,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar",
+        "source": "modrinth",
+        "projectId": "XaDC71GB",
+        "versionId": "cZu4cHY3"
+      }
+    },
+    {
+      "id": "lootr",
+      "name": "Lootr",
+      "filename": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "version": "1.21.1-1.11.38.127",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "7496051c1ba98f8801b8eb81773d1baec16166c3d2c5682476bd6f9433f794095099cea609fd5610525edb7c450b1bacd0011a31763e91c77c9a0034c8245ca3",
+      "sha1": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58",
+      "size": 1075929,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/SPOrIzX8/lootr-neoforge-1.21.1-1.11.38.127.jar",
+        "source": "modrinth",
+        "projectId": "EltpO5cN",
+        "versionId": "SPOrIzX8"
+      }
+    },
+    {
+      "id": "mousetweaks",
+      "name": "Mouse Tweaks",
+      "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "version": "1.21-2.26.1-neoforge",
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "f95c0cc881211ee0442434976775e07aae40b4a2ba4e3a85455bc57ca9d3c991e239cd98374a8abd442dc9c378dcd9001e2caa1bf69991d424b5652dd7f3483b",
+      "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+      "size": 73938,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+        "source": "modrinth",
+        "projectId": "aC3cM3Vq",
+        "versionId": "9I21YYxf"
+      },
+      "category": "QoL & Inventory",
+      "description": "Drag-to-craft, wheel scrolling, and faster inventory item moving."
+    },
+    {
+      "id": "nochatreports",
+      "name": "No Chat Reports",
+      "filename": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+      "version": "NeoForge-1.21.1-v2.9.1",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "292a3623b5addb17e9f15681a4f2534562e9882ef809e504f49da4778fafc12e21a71995b5d05554d435201f401ace1e86af50e6e26f6ce9d203a5896a1ece21",
+      "sha1": "9edfc7861277ff661141304dc8216f83eacdd9af",
+      "size": 306668,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/ZV8eL55E/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+        "source": "modrinth",
+        "projectId": "qQyHxfxd",
+        "versionId": "ZV8eL55E"
+      },
+      "category": "Performance & Privacy",
+      "description": "Disables chat cryptographic signing indicators and report prompts."
+    },
+    {
+      "id": "oc2r",
+      "name": "OpenComputers II: Modern",
+      "filename": "oc2r-1.21.1-neoforge-0.1.1-beta.4+eaa8663.jar",
+      "version": "oc2r-1.21.1-neoforge-0.1.1-beta.4+eaa8663",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "ccbb30b52fc68777271dfce9b82814bb83b83b8ed82efe567a9321f8c52e8f1e01fe5955d0869fdb97cc2e1f70f3b9b0b138dc5bd9cb35bf35bc627996cce96a",
+      "sha1": "90dc2e283f20c48d9f56900e34de6c4c30cc7c0c",
+      "size": 9710446,
+      "download": {
+        "type": "direct",
+        "url": "https://github.com/DivByDiamond/OC2R/releases/download/v0.1.1-beta.4/oc2r-1.21.1-neoforge-0.1.1-beta.4%2Beaa8663.jar",
+        "source": "github-release"
+      }
+    },
+    {
+      "id": "ok_zoomer",
+      "name": "Ok Zoomer - It's Zoom!",
+      "filename": "ok_zoomer-neo-10.0.0-beta.15.jar",
+      "version": "10.0.0-beta.15",
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "8a38c306eb3cfa6531fa403a09921b3a50f0175f54946567c2e227cc526aae156a624ff947bede189bf5de33b828183579bc22d50f4a78206cf69940b3ef6be1",
+      "sha1": "5369f0e28e93230d04c026cb31ef4d364799ad77",
+      "size": 216719,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/aXf2OSFU/versions/byiGSVuQ/ok_zoomer-neo-10.0.0-beta.15.jar",
+        "source": "modrinth",
+        "projectId": "aXf2OSFU",
+        "versionId": "byiGSVuQ"
+      },
+      "category": "Visuals & Shaders",
+      "description": "Smooth configurable camera zoom keybind."
+    },
+    {
+      "id": "owo",
+      "name": "oωo (owo-lib)",
+      "filename": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+      "version": "0.12.15.6-beta.1+1.21",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "fc843ef350c4af6748d9fd6ecd3c28f96262cf46d46a8329029f49ea4f9eb87238113a8a415e8bba2c4f346c718bf450194f6f5823dfbf1ae7312529a81c3e5c",
+      "sha1": "3a7f843ce3a4d24f8765a74bc5dde914b316b992",
+      "size": 1223197,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+        "source": "modrinth",
+        "projectId": "ccKDOlHs",
+        "versionId": "wbdHEItB"
+      }
+    },
+    {
+      "id": "platform",
+      "name": "Platform",
+      "filename": "Platform-neoforge-1.21.1-1.4.2.jar",
+      "version": "1.4.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "24f9640cc830ffc9b921f89187aaa2ee41aeb9949b36a9ab11b94313c9f4eebb94e5aa7ee3089237f677d3c72aa860bb2bf332c900030c8f7dd5bbcc25ece73a",
+      "sha1": "38947983b65b08bffdcbbc347949a7bc5c6426e1",
+      "size": 550771,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/i6fiqm5y/versions/rh4p4ixM/Platform-neoforge-1.21.1-1.4.2.jar",
+        "source": "modrinth",
+        "projectId": "i6fiqm5y",
+        "versionId": "rh4p4ixM"
+      }
+    },
+    {
+      "id": "playerrevive",
+      "name": "PlayerRevive",
+      "filename": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+      "version": "2.1.3",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "ef3e117f1c1cddb4d42d506d1d58dca6e058aecad77f53e5626019691abfb224858aa2fe668af5cc0f9f879d311162517c10883379e5fcc7d4578dde0a9e4d97",
+      "sha1": "6e7b29151996c3302751636fc4a42e4661c57b21",
+      "size": 5307904,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/WkALsK2l/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+        "source": "modrinth",
+        "projectId": "ABIMzABM",
+        "versionId": "WkALsK2l"
+      }
+    },
+    {
+      "id": "powergrid",
+      "name": "Create: Power Grid",
+      "filename": "powergrid-mc1.21.1-0.6.2.jar",
+      "version": "0.6.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "60307e23a27526d22bf753d387edef5a2f2a063a04a47b69e98b7f71bbad32fdf17e05f9838008e47a5999a60e5e77a91f0695215d0ab57694f0034fde9873ca",
+      "sha1": "e09452dac8202e31f282149d45c49dcdb218bd54",
+      "size": 5738480,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/eWiBLJ9R/versions/jCkPHjmP/powergrid-mc1.21.1-0.6.2.jar",
+        "source": "modrinth",
+        "projectId": "eWiBLJ9R",
+        "versionId": "jCkPHjmP"
+      }
+    },
+    {
+      "id": "resourcefulconfig",
+      "name": "Resourceful Config",
+      "filename": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "version": "3.0.11",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87",
+      "sha1": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031",
+      "size": 341009,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+        "source": "modrinth",
+        "projectId": "M1953qlQ",
+        "versionId": "lSbyRD6v"
+      }
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "filename": "sable-neoforge-1.21.1-2.0.6.jar",
+      "version": "2.0.6+mc1.21.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "76d293ce751a01cb9c095a3659b0a41e03e005480bc9d76dfdc73ec7c2eabf7923740c7b077921d42616673c496cd5143569f2085ddcebe174fd91d81e2a04b8",
+      "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf",
+      "size": 12986135,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar",
+        "source": "modrinth",
+        "projectId": "T9PomCSv",
+        "versionId": "fg9dTRz9"
+      }
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "filename": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "version": "mc1.21.1-0.8.13-neoforge",
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
+      "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+      "size": 1292934,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+        "source": "modrinth",
+        "projectId": "AANobbMI",
+        "versionId": "uMOpc5uV"
+      },
+      "category": "Visuals & Shaders",
+      "description": "Modern rendering engine for much higher FPS (required if Iris Shaders is enabled)."
+    },
+    {
+      "id": "sophisticatedbackpacks",
+      "name": "Sophisticated Backpacks",
+      "filename": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "version": "1.21.1-3.26.27.2292",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "cfeccf7af77b0fa6143d7f6371e22f4eb0901d5b05e774bc59e31ffc2ab2463e392d685ee7d3b857bd546916f51b7a065152b4bb1c7420d8ec1a9935e7cc0afc",
+      "sha1": "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb",
+      "size": 1377347,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+        "source": "modrinth",
+        "projectId": "TyCTlI4b",
+        "versionId": "vhkbiwCN"
+      }
+    },
+    {
+      "id": "sophisticatedcore",
+      "name": "Sophisticated Core",
+      "filename": "sophisticatedcore-1.21.1-1.5.52.2544.jar",
+      "version": "1.21.1-1.5.52.2544",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "e300d8686fec214bfdcb2e547f8a89c7bed7036c2ee45e7352294a16546a2b5f054c6212d5c52350ba1694b4114270495eaf4787dcb0a4595fc92a114b00f7e9",
+      "sha1": "9a05a777a9132dd56791c0d92c1ff70e4d525d77",
+      "size": 1888177,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar",
+        "source": "modrinth",
+        "projectId": "nmoqTijg",
+        "versionId": "1LO8b7wj"
+      }
+    },
+    {
+      "id": "structure_layout_optimizer",
+      "name": "Structure Layout Optimizer",
+      "filename": "structure_layout_optimizer-neoforge-1.0.13.jar",
+      "version": "1.0.13+1.21.1-neoforge",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "61629e94f05bb9baadfd4ef480ec2158b0633a0c72c4e688660b40e549e1f7b3621058de0743f31f5014370158bc6ea223bdc5929a8183fbe041d50653211703",
+      "sha1": "f6c9a3393e9b833ca4671c093c38fccabcdaea0d",
+      "size": 95065,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/cn0D1llp/structure_layout_optimizer-neoforge-1.0.13.jar",
+        "source": "modrinth",
+        "projectId": "ayPU0OHc",
+        "versionId": "cn0D1llp"
+      }
+    },
+    {
+      "id": "t_and_t",
+      "name": "Towns and Towers",
+      "filename": "t_and_t-fabric-neoforge-1.13.11.jar",
+      "version": "1.13.11",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "7464b1556250ceee25b4b531e07f65568c98a9d26f97232c1f6016be63ff243891de8283e072981deb968ea7d8b83bdc1579ee842b6b792446f4c26a43af4b62",
+      "sha1": "8f00e36a11568c0b66bbdf5c0e9ee492e511b303",
+      "size": 3553006,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar",
+        "source": "modrinth",
+        "projectId": "DjLobEOy",
+        "versionId": "DZxwgj6V"
+      }
+    },
+    {
+      "id": "tectonic",
+      "name": "Tectonic",
+      "filename": "tectonic-3.0.28-neoforge-21.1.jar",
+      "version": "3.0.28-neoforge-21.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81",
+      "sha1": "db15156eec4320c2997c4dd4948119472de01224",
+      "size": 451757,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar",
+        "source": "modrinth",
+        "projectId": "lWDHr9jE",
+        "versionId": "n4iyW7aB"
+      }
+    },
+    {
+      "id": "terrablender",
+      "name": "TerraBlender",
+      "filename": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "version": "4.1.0.8",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50",
+      "sha1": "744394d979b422be560babf9df7a6800ede9ac5b",
+      "size": 120365,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+        "source": "modrinth",
+        "projectId": "kkmrDlKT",
+        "versionId": "6e8GCrLb"
+      }
+    },
+    {
+      "id": "terrablenderfix",
+      "name": "TerraBlenderFix",
+      "filename": "terrablenderfix-neoforge-1.21.1-0.0.1.jar",
+      "version": "0.0.1",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "b54de742dec0d9227b1ac805f749850376a5ef89fc3d7370ab85ec96c509e63e00fc26c94eb56b91cbdd4408a01ac83b4b1571080c7dfa5fb2b0a71fe6a05c2d",
+      "sha1": "90a0b2d9335817566552607aa148e3b489fdc621",
+      "size": 15278,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/t2pgJYye/versions/mj0Dc8K5/terrablenderfix-neoforge-1.21.1-0.0.1.jar",
+        "source": "modrinth",
+        "projectId": "t2pgJYye",
+        "versionId": "mj0Dc8K5"
+      }
+    },
+    {
+      "id": "terralith",
+      "name": "Terralith",
+      "filename": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "version": "2.6.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "35298f1682567f63dc16658b04cee5498b30819f1c05f9712b4480d7f5eb17059db3b13ab14f81a05fe257149d11ced2cce2030d3727c1747edd8657c53e2a85",
+      "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224",
+      "size": 2814865,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+        "source": "modrinth",
+        "projectId": "8oi3bsk5",
+        "versionId": "IY93YaEe"
+      }
+    },
+    {
+      "id": "vanillabackport",
+      "name": "Vanilla Backport",
+      "filename": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "version": "1.2.2",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "89b0fbe66fb26cbc74d8ba55d2e6c76ea9652a0812582a955b1f32604a1d033f2be59f06df7cd4232520b8edba6074ac724525136d5ceaa1cfce88a53ab7d9a0",
+      "sha1": "12871e5330f8b33df7740a975047fc9a584d0387",
+      "size": 63870495,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/6xwxDTgf/versions/mGS7BxD4/VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+        "source": "modrinth",
+        "projectId": "6xwxDTgf",
+        "versionId": "mGS7BxD4"
+      }
+    },
+    {
+      "id": "vinery",
+      "name": "[Let's Do] Vinery",
+      "filename": "letsdo-vinery-neoforge-1.5.6.jar",
+      "version": "1.5.6",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "51c31c756de0f54a91f28c4d072925e0793ae70aefde2d23ea7ca3c5b7050ce04cc1885531ea459d1ea6adefb05d7c37616e3c9102f0fea50234f04043f6b970",
+      "sha1": "2e2866ba9abdfff57509b291b76567054e1d5065",
+      "size": 2570708,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/NmoLFrhq/letsdo-vinery-neoforge-1.5.6.jar",
+        "source": "modrinth",
+        "projectId": "1DWmBJVA",
+        "versionId": "NmoLFrhq"
+      }
+    },
+    {
+      "id": "wover",
+      "name": "WorldWeaver: New Dawn",
+      "filename": "worldweaver-21.0.37.jar",
+      "version": "21.0.37",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "7911c400240fa517ba2be5c6088b8546e768279363e2395e012a6635fc8625944cf4fe6a61519d3a5266f675947a2de42f077d2411bbedf8bfd17e6cd2022a90",
+      "sha1": "66d66327379a911099df1ba82ea00438cc221499",
+      "size": 2238915,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/R8uGDQpB/versions/Vo5Z2GLO/worldweaver-21.0.37.jar",
+        "source": "modrinth",
+        "projectId": "R8uGDQpB",
+        "versionId": "Vo5Z2GLO"
+      }
+    },
+    {
+      "id": "wthit",
+      "name": "WTHIT",
+      "filename": "wthit-1.21.1-neo-12.11.0.jar",
+      "version": "neo-12.11.0",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "4c39f2049c44ce6c82b094f49d72f0da6d718f376174bf30b5adebce7fb1dba955f7c692cdb07e6057822d347dfa8c548315a65acc280b3a845392b9ab02076b",
+      "sha1": "5b9b40598acb6a4316ea91286f2b667a448bc1b1",
+      "size": 866181,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/6AQIaxuO/versions/1MZXi2LH/wthit-1.21.1-neo-12.11.0.jar",
+        "source": "modrinth",
+        "projectId": "6AQIaxuO",
+        "versionId": "1MZXi2LH"
+      },
+      "category": "Maps & HUD",
+      "description": "HUD tooltip showing the block or entity you are looking at."
+    },
+    {
+      "id": "wunderlib",
+      "name": "WunderLib: New Dawn",
+      "filename": "wunderlib-21.0.12.jar",
+      "version": "21.0.12",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "500bc4936cd339ebfebbe859cb5fdc9275184e9d6d364c86ad7e1f5a2ec9fb42c01beb9d093fbce2d6a29a67d33c5b95a6339dcea0ac7eeae2ffffeefb988bb9",
+      "sha1": "ad7ce5c8c3c413617376cdbaad3e1dbbb6024fad",
+      "size": 378847,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/HZmhgdJk/versions/irPnAejT/wunderlib-21.0.12.jar",
+        "source": "modrinth",
+        "projectId": "HZmhgdJk",
+        "versionId": "irPnAejT"
+      }
+    },
+    {
+      "id": "xaerominimap",
+      "name": "Xaero's Minimap",
+      "filename": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "version": "neoforge-1.21.1-26.6.0",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "d56b93ddb921285624b491d6a85aba23748bec9974867399c881c257eb25a746df92a735473adf3a6875e0928a56ff78245d5238eb9207b0e45c3fec20c896dc",
+      "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00",
+      "size": 2186351,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+        "source": "modrinth",
+        "projectId": "1bokaNcj",
+        "versionId": "irjR7dHk"
+      },
+      "category": "Maps & HUD",
+      "description": "In-game corner minimap with waypoints."
+    },
+    {
+      "id": "xaeroworldmap",
+      "name": "Xaero's World Map",
+      "filename": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "version": "neoforge-1.21.1-1.47.0",
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "sha512": "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13",
+      "sha1": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f",
+      "size": 1427078,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+        "source": "modrinth",
+        "projectId": "NcUtCpym",
+        "versionId": "SnQ4SoDe"
+      },
+      "category": "Maps & HUD",
+      "description": "Fullscreen explorable world map (integrates with Xaero's Minimap)."
+    },
+    {
+      "id": "yet_another_config_lib_v3",
+      "name": "YetAnotherConfigLib (YACL)",
+      "filename": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "version": "3.8.2+1.21.1-neoforge",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
+      "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+      "size": 1118651,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+        "source": "modrinth",
+        "projectId": "1eAoo2KR",
+        "versionId": "7TVdVtxF"
+      }
+    },
+    {
+      "id": "yungsapi",
+      "name": "YUNG's API",
+      "filename": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "version": "1.21.1-NeoForge-5.1.9",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "7e3cf0b429e8a1c51dca094c2d8eabf12245bb42cbcd8b6e3e54959f931bef93201b81a08d200b417059aaa438e8eb445c3978a09568597bfb588199b7775967",
+      "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+      "size": 413763,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+        "source": "modrinth",
+        "projectId": "Ua7DFN59",
+        "versionId": "2prKITKh"
+      }
+    },
+    {
+      "id": "zfastnoise",
+      "name": "Fast Noise",
+      "filename": "zfastnoise-1.0.13+1.21.1+neoforge.jar",
+      "version": "1.0.13+1.21.1+neoforge",
+      "side": "both",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "23c50dc3d75da96d87b065381e32a979528017f872d056bf1cb012e085122734ab218ea8af7b5570403d83c88ebfb53296969af47198fdb637058753d3974278",
+      "sha1": "7b9f0b4d62a6e30505f8e64ebb58dfd2dc46c81e",
+      "size": 39526,
+      "download": {
+        "type": "direct",
+        "url": "https://cdn.modrinth.com/data/OnlVIpq5/versions/9vSFkDAr/zfastnoise-1.0.13%2B1.21.1%2Bneoforge.jar",
+        "source": "modrinth",
+        "projectId": "OnlVIpq5",
+        "versionId": "9vSFkDAr"
+      }
+    },
+    {
+      "id": "zombienautilusfix",
+      "name": "Zombie Nautilus Jockey Fix",
+      "filename": "zombienautilusfix-1.21.1-1.0.0.jar",
+      "version": "1.0.0",
+      "side": "server",
+      "optional": false,
+      "defaultEnabled": true,
+      "sha512": "b8e3ca60f27ccf5e2df9b098ec46db2c81c387f7c0d7522e3124925785d07325713fd44628cba3cb00981b005081b3eff55be6f15f902c71d4af47de2716cae8",
+      "sha1": "2cf425f51ba8a59a184524a8bfa077de52c239a2",
+      "size": 6674,
+      "download": {
+        "type": "repo_relative",
+        "path": "jars/zombienautilusfix-1.21.1-1.0.0.jar",
+        "source": "custom-repo"
+      },
+      "description": "Server-side fix restoring natural Zombie Nautilus jockey spawns with VanillaBackport 1.2.2."
+    }
+  ]
+}

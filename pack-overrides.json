@@ -1,0 +1,142 @@
+{
+  "packName": "Create Aero :3",
+  "packVersion": "1.0.0",
+  "minecraftVersion": "1.21.1",
+  "neoforgeVersion": "21.1.268",
+  "changelog": "Initial Create Aero :3 modpack manifest (72 mods, including server-side Zombie Nautilus Jockey Fix).",
+  "mods": {
+    "sodium": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Visuals & Shaders",
+      "description": "Modern rendering engine for much higher FPS (required if Iris Shaders is enabled)."
+    },
+    "iris": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Visuals & Shaders",
+      "description": "Shader pack support for Minecraft (requires Sodium).",
+      "requires": ["sodium"]
+    },
+    "distanthorizons": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Visuals & Shaders",
+      "description": "LOD distant terrain rendering far beyond normal render distance. Disable on lower-end PCs if needed."
+    },
+    "lambdynlights": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Visuals & Shaders",
+      "description": "Dynamic lighting for held torches, lanterns, and glowing entities."
+    },
+    "ok_zoomer": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Visuals & Shaders",
+      "description": "Smooth configurable camera zoom keybind."
+    },
+    "xaerominimap": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Maps & HUD",
+      "description": "In-game corner minimap with waypoints."
+    },
+    "xaeroworldmap": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Maps & HUD",
+      "description": "Fullscreen explorable world map (integrates with Xaero's Minimap)."
+    },
+    "emi": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Maps & HUD",
+      "description": "Recipe & item browser with crafting trees."
+    },
+    "wthit": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Maps & HUD",
+      "description": "HUD tooltip showing the block or entity you are looking at."
+    },
+    "appleskin": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Maps & HUD",
+      "description": "Displays food saturation, exhaustion, and restored hunger on the HUD."
+    },
+    "mousetweaks": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "QoL & Inventory",
+      "description": "Drag-to-craft, wheel scrolling, and faster inventory item moving."
+    },
+    "inventorysorter": {
+      "side": "client",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "QoL & Inventory",
+      "description": "One-click middle-mouse inventory and container sorting."
+    },
+    "ferritecore": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Performance & Privacy",
+      "description": "Significantly reduces Minecraft RAM usage."
+    },
+    "lithium": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Performance & Privacy",
+      "description": "General game physics, AI, and tick performance optimizations."
+    },
+    "c2me": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Performance & Privacy",
+      "description": "Multithreaded chunk loading and generation (mainly affects singleplayer/server)."
+    },
+    "nochatreports": {
+      "side": "both",
+      "optional": true,
+      "defaultEnabled": true,
+      "category": "Performance & Privacy",
+      "description": "Disables chat cryptographic signing indicators and report prompts."
+    },
+    "oc2r": {
+      "side": "both",
+      "optional": false,
+      "download": {
+        "type": "direct",
+        "url": "https://github.com/DivByDiamond/OC2R/releases/download/v0.1.1-beta.4/oc2r-1.21.1-neoforge-0.1.1-beta.4%2Beaa8663.jar",
+        "source": "github-release"
+      }
+    },
+    "zombienautilusfix": {
+      "name": "Zombie Nautilus Jockey Fix",
+      "side": "server",
+      "optional": false,
+      "description": "Server-side fix restoring natural Zombie Nautilus jockey spawns with VanillaBackport 1.2.2.",
+      "download": {
+        "type": "repo_relative",
+        "path": "jars/zombienautilusfix-1.21.1-1.0.0.jar",
+        "source": "custom-repo"
+      }
+    }
+  }
+}

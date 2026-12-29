@@ -1,0 +1,61 @@
+name: Validate Modpack Manifest
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate manifest.json structure and local JAR hashes
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, sys
+          from pathlib import Path
+
+          manifest = Path("manifest.json")
+          data = json.loads(manifest.read_text(encoding="utf-8"))
+          assert data.get("schemaVersion") == 1, "Expected schemaVersion == 1"
+          mods = data["mods"]
+          assert isinstance(mods, list) and mods, "mods must be non-empty"
+
+          seen_ids, seen_files = set(), set()
+          by_id = {}
+          for m in mods:
+              mid, fn = m["id"], m["filename"]
+              assert mid not in seen_ids, f"Duplicate id: {mid}"
+              assert fn not in seen_files, f"Duplicate filename: {fn}"
+              assert m["side"] in ("both", "client", "server"), f"Invalid side: {m['side']}"
+              seen_ids.add(mid)
+              seen_files.add(fn)
+              by_id[mid] = m
+              dl = m["download"]
+              if dl["type"] == "repo_relative":
+                  p = Path(dl["path"])
+                  assert p.is_file(), f"Missing repo_relative jar: {p}"
+                  raw = p.read_bytes()
+                  assert hashlib.sha512(raw).hexdigest() == m["sha512"], f"SHA-512 mismatch: {p}"
+                  assert len(raw) == m["size"], f"Size mismatch: {p}"
+              elif dl["type"] == "direct":
+                  assert dl["url"].startswith("https://"), f"Non-HTTPS URL: {dl['url']}"
+              elif dl["type"] == "manual":
+                  assert dl["pageUrl"].startswith("https://"), f"Non-HTTPS manual pageUrl: {dl['pageUrl']}"
+              else:
+                  raise AssertionError(f"Unknown download type: {dl['type']}")
+
+          for mid, m in by_id.items():
+              for dep in m.get("requires", []):
+                  assert dep in by_id, f"{mid} requires unknown mod {dep}"
+
+          print(f"Manifest OK: {data['packName']} v{data['packVersion']} ({len(mods)} mods)")
+          PY
