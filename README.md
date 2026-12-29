@@ -1,24 +1,16 @@
 # Create Aero :3 — Modpack Manifest Repository
 
-This folder is ready to be pushed directly as its own **public GitHub repository** (e.g. `https://github.com/<your-user>/create-aero-pack`).
+Live repository for **Create Aero :3** (`Minecraft 1.21.1` / `NeoForge 21.1.268`):
+- **Manifest URL:** `https://raw.githubusercontent.com/TheDartFrog/minecraft-modpack-modlist/main/manifest.json`
+- **Drop-In Updater JAR:** [`updater/`](updater/) *(download `modpack-updater-1.1.0.jar` and place it in your `mods/` folder)*
 
-## Quick Publish Setup
+## Player & Server Setup
 
-1. Create a new public repository on GitHub (for example, `create-aero-pack`).
-2. Push the contents of this `pack-repo/` folder to its `main` branch:
-   ```bash
-   cd pack-repo
-   git init -b main
-   git add .
-   git commit -m "Initial Create Aero :3 manifest (v1.0.0)"
-   git remote add origin https://github.com/<your-user>/create-aero-pack.git
-   git push -u origin main
-   ```
-3. Your live manifest URL is:
-   ```
-   https://raw.githubusercontent.com/<your-user>/create-aero-pack/main/manifest.json
-   ```
-4. Set that URL in `config/modpack-updater.json` (or rebuild the mod with `-PmanifestUrl=<url>` so the default URL is baked into the `.jar`).
+1. Create or open a **Minecraft `1.21.1` + NeoForge `21.1.268`** profile/instance (CurseForge, PrismLauncher, Modrinth App, vanilla NeoForge, or dedicated server).
+2. Download the `.jar` from [`updater/`](updater/) and drop it into the root `mods/` folder.
+3. Launch Minecraft (or start the dedicated server) — the repository URL is baked into the `.jar`, so mods sync automatically into `pack-mods/` before NeoForge loads them.
+   - **Self-updating:** Future updater releases pushed to `updater/` + `manifest.json` activate automatically on launch inside `pack-mods/.updater/` (zero restarts, never touches `mods/`).
+   - **Optional mods:** Players can toggle optional client mods (Iris, Distant Horizons, maps, etc.) from the **"Pack Mods"** button on the Main Menu.
 
 ## Publishing a Modpack Update
 
@@ -32,6 +24,18 @@ This folder is ready to be pushed directly as its own **public GitHub repository
 4. Commit and push `pack-repo/` to `main`.
    - **Clients** see the update prompt on their next launch and download changes *before* NeoForge loads mods (zero restart needed).
    - **Dedicated Server** broadcasts an in-chat update alert while running and syncs `both + server` mods automatically on its next boot.
+
+## Publishing an Updater Self-Update
+
+1. Bump `mod_version` in `mod/gradle.properties` and build:
+   ```bash
+   cd mod && ./gradlew buildReleaseJar
+   ```
+2. Copy the new JAR into `pack-repo/updater/` and update `manifest.json`'s `"updater"` block:
+   ```bash
+   python3 tools/publish_updater.py
+   ```
+3. Commit and push `pack-repo/` to `main`. Existing clients and servers pick up the new engine automatically on their next boot.
 
 ## Mod Sides & Optionality
 

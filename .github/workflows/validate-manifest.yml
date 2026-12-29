@@ -20,12 +20,38 @@ jobs:
       - name: Validate manifest.json structure and local JAR hashes
         run: |
           python3 - <<'PY'
-          import hashlib, json, sys
+          import hashlib, json, sys, zipfile
           from pathlib import Path
 
           manifest = Path("manifest.json")
           data = json.loads(manifest.read_text(encoding="utf-8"))
           assert data.get("schemaVersion") == 1, "Expected schemaVersion == 1"
+
+          updater = data.get("updater")
+          if updater is not None:
+              assert updater.get("version"), "updater.version missing"
+              fn = updater.get("filename", "")
+              assert fn.endswith(".jar") and "/" not in fn and "\\" not in fn and ".." not in fn, f"Invalid updater filename: {fn}"
+              dl = updater["download"]
+              if dl["type"] == "repo_relative":
+                  p = Path(dl["path"])
+                  assert p.is_file(), f"Missing updater jar: {p}"
+                  raw = p.read_bytes()
+                  assert hashlib.sha512(raw).hexdigest() == updater["sha512"], f"Updater SHA-512 mismatch: {p}"
+                  assert len(raw) == updater["size"], f"Updater size mismatch: {p}"
+                  with zipfile.ZipFile(p, "r") as zf:
+                      names = set(zf.namelist())
+                      for req in (
+                          "dev/createaero/updater/locator/UpdaterEngine.class",
+                          "META-INF/embedded/modpack-updater-runtime.jar",
+                          "dev/createaero/updater/locator/defaults.properties",
+                      ):
+                          assert req in names, f"Updater jar missing {req}"
+              elif dl["type"] == "direct":
+                  assert dl["url"].startswith("https://"), f"Non-HTTPS updater URL: {dl['url']}"
+              else:
+                  raise AssertionError(f"Unknown updater download type: {dl['type']}")
+
           mods = data["mods"]
           assert isinstance(mods, list) and mods, "mods must be non-empty"
 
