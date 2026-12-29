@@ -10,7 +10,10 @@
       "optional": true,
       "defaultEnabled": true,
       "category": "Visuals & Shaders",
-      "description": "Modern rendering engine for much higher FPS (required if Iris Shaders is enabled)."
+      "description": "Modern rendering engine for much higher FPS (required if Iris Shaders is enabled).",
+      "descriptions": {
+        "pl_pl": "Nowoczesny silnik renderowania dający znacznie więcej FPS (wymagany dla Iris Shaders)."
+      }
     },
     "iris": {
       "side": "client",
@@ -18,6 +21,9 @@
       "defaultEnabled": true,
       "category": "Visuals & Shaders",
       "description": "Shader pack support for Minecraft (requires Sodium).",
+      "descriptions": {
+        "pl_pl": "Obsługa paczek shaderów w Minecrafcie (wymaga Sodium)."
+      },
       "requires": ["sodium"]
     },
     "distanthorizons": {
@@ -25,98 +31,140 @@
       "optional": true,
       "defaultEnabled": true,
       "category": "Visuals & Shaders",
-      "description": "LOD distant terrain rendering far beyond normal render distance. Disable on lower-end PCs if needed."
+      "description": "LOD distant terrain rendering far beyond normal render distance. Disable on lower-end PCs if needed.",
+      "descriptions": {
+        "pl_pl": "Renderowanie odległego terenu (LOD) daleko poza zwykłym zasięgiem. Wyłącz na słabszych PC."
+      }
     },
     "lambdynlights": {
       "side": "client",
       "optional": true,
       "defaultEnabled": true,
       "category": "Visuals & Shaders",
-      "description": "Dynamic lighting for held torches, lanterns, and glowing entities."
+      "description": "Dynamic lighting for held torches, lanterns, and glowing entities.",
+      "descriptions": {
+        "pl_pl": "Dynamiczne oświetlenie dla trzymanych pochodni, latarni i świecących bytów."
+      }
     },
     "ok_zoomer": {
       "side": "client",
       "optional": true,
       "defaultEnabled": true,
       "category": "Visuals & Shaders",
-      "description": "Smooth configurable camera zoom keybind."
+      "description": "Smooth configurable camera zoom keybind.",
+      "descriptions": {
+        "pl_pl": "Płynne, konfigurowalne przybliżenie kamery pod klawiszem."
+      }
     },
     "xaerominimap": {
       "side": "both",
       "optional": true,
       "defaultEnabled": true,
       "category": "Maps & HUD",
-      "description": "In-game corner minimap with waypoints."
+      "description": "In-game corner minimap with waypoints.",
+      "descriptions": {
+        "pl_pl": "Minimapa w rogu ekranu z punktami nawigacyjnymi (waypointami)."
+      }
     },
     "xaeroworldmap": {
       "side": "both",
       "optional": true,
       "defaultEnabled": true,
       "category": "Maps & HUD",
-      "description": "Fullscreen explorable world map (integrates with Xaero's Minimap)."
+      "description": "Fullscreen explorable world map (integrates with Xaero's Minimap).",
+      "descriptions": {
+        "pl_pl": "Pełnoekranowa mapa odkrytego świata (współpracuje z Xaero's Minimap)."
+      }
     },
     "emi": {
       "side": "both",
       "optional": true,
       "defaultEnabled": true,
       "category": "Maps & HUD",
-      "description": "Recipe & item browser with crafting trees."
+      "description": "Recipe & item browser with crafting trees.",
+      "descriptions": {
+        "pl_pl": "Przeglądarka receptur i przedmiotów z drzewkami craftingu."
+      }
     },
     "wthit": {
       "side": "both",
       "optional": true,
       "defaultEnabled": true,
       "category": "Maps & HUD",
-      "description": "HUD tooltip showing the block or entity you are looking at."
+      "description": "HUD tooltip showing the block or entity you are looking at.",
+      "descriptions": {
+        "pl_pl": "Podpowiedź na ekranie pokazująca blok lub byt, na który patrzysz."
+      }
     },
     "appleskin": {
       "side": "both",
       "optional": true,
       "defaultEnabled": true,
       "category": "Maps & HUD",
-      "description": "Displays food saturation, exhaustion, and restored hunger on the HUD."
+      "description": "Displays food saturation, exhaustion, and restored hunger on the HUD.",
+      "descriptions": {
+        "pl_pl": "Pokazuje na HUD-zie nasycenie, zmęczenie i przywracany głód."
+      }
     },
     "mousetweaks": {
       "side": "client",
       "optional": true,
       "defaultEnabled": true,
       "category": "QoL & Inventory",
-      "description": "Drag-to-craft, wheel scrolling, and faster inventory item moving."
+      "description": "Drag-to-craft, wheel scrolling, and faster inventory item moving.",
+      "descriptions": {
+        "pl_pl": "Przeciąganie w craftingu, kółko myszy i szybsze przenoszenie przedmiotów."
+      }
     },
     "inventorysorter": {
       "side": "client",
       "optional": true,
       "defaultEnabled": true,
       "category": "QoL & Inventory",
-      "description": "One-click middle-mouse inventory and container sorting."
+      "description": "One-click middle-mouse inventory and container sorting.",
+      "descriptions": {
+        "pl_pl": "Sortowanie ekwipunku i skrzyń jednym kliknięciem środkowego przycisku myszy."
+      }
     },
     "ferritecore": {
       "side": "both",
       "optional": true,
       "defaultEnabled": true,
       "category": "Performance & Privacy",
-      "description": "Significantly reduces Minecraft RAM usage."
+      "description": "Significantly reduces Minecraft RAM usage.",
+      "descriptions": {
+        "pl_pl": "Znacznie zmniejsza zużycie pamięci RAM przez Minecrafta."
+      }
     },
     "lithium": {
       "side": "both",
       "optional": true,
       "defaultEnabled": true,
       "category": "Performance & Privacy",
-      "description": "General game physics, AI, and tick performance optimizations."
+      "description": "General game physics, AI, and tick performance optimizations.",
+      "descriptions": {
+        "pl_pl": "Ogólna optymalizacja fizyki gry, AI mobów oraz wydajności ticków."
+      }
     },
     "c2me": {
       "side": "both",
       "optional": true,
       "defaultEnabled": true,
       "category": "Performance & Privacy",
-      "description": "Multithreaded chunk loading and generation (mainly affects singleplayer/server)."
+      "description": "Multithreaded chunk loading and generation (mainly affects singleplayer/server).",
+      "descriptions": {
+        "pl_pl": "Wielowątkowe ładowanie i generowanie chunków (głównie singleplayer/serwer)."
+      }
     },
     "nochatreports": {
       "side": "both",
       "optional": true,
       "defaultEnabled": true,
       "category": "Performance & Privacy",
-      "description": "Disables chat cryptographic signing indicators and report prompts."
+      "description": "Disables chat cryptographic signing indicators and report prompts.",
+      "descriptions": {
+        "pl_pl": "Wyłącza wskaźniki podpisywania czatu i monity o zgłaszaniu wiadomości."
+      }
     },
     "oc2r": {
       "side": "both",

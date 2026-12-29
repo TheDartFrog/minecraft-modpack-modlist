@@ -6,14 +6,14 @@
   "neoforgeVersion": "21.1.268",
   "changelog": "Initial Create Aero :3 modpack manifest (72 mods, including server-side Zombie Nautilus Jockey Fix).",
   "updater": {
-    "version": "1.2.0",
-    "filename": "modpack-updater-1.2.0.jar",
-    "sha512": "81cfd2049164d1232f97df74c2cbdf385d8664d34c14c15aae1814da40da7dc6a04b134498ca3d413827d39ca9826065aa48eb364ab2548a8635a10519a7d981",
-    "sha1": "97f08b8771f654dcbdd191e5db63c3a2b3cb2395",
-    "size": 135373,
+    "version": "1.3.0",
+    "filename": "modpack-updater-1.3.0.jar",
+    "sha512": "2c8f41b390d911bea21b7df27da6b19bb15e7567781b0eedfa59c70074ed30cbba6e2bec85cb47b71b23266c41ef1ca9f614be8dfda56e42f71100f5fc1bb6d2",
+    "sha1": "6b0642f4478bae3eaa4baea2aac153f7fc791e00",
+    "size": 141911,
     "download": {
       "type": "repo_relative",
-      "path": "updater/modpack-updater-1.2.0.jar",
+      "path": "updater/modpack-updater-1.3.0.jar",
       "source": "repo-jar"
     }
   },
@@ -128,7 +128,10 @@
         "versionId": "uAKA6Laj"
       },
       "category": "Maps & HUD",
-      "description": "Displays food saturation, exhaustion, and restored hunger on the HUD."
+      "description": "Displays food saturation, exhaustion, and restored hunger on the HUD.",
+      "descriptions": {
+        "pl_pl": "Pokazuje na HUD-zie nasycenie, zmęczenie i przywracany głód."
+      }
     },
     {
       "id": "architectury",
@@ -396,7 +399,10 @@
         "versionId": "VACgDPOc"
       },
       "category": "Performance & Privacy",
-      "description": "Multithreaded chunk loading and generation (mainly affects singleplayer/server)."
+      "description": "Multithreaded chunk loading and generation (mainly affects singleplayer/server).",
+      "descriptions": {
+        "pl_pl": "Wielowątkowe ładowanie i generowanie chunków (głównie singleplayer/serwer)."
+      }
     },
     {
       "id": "cloth_config",
@@ -550,7 +556,10 @@
         "versionId": "tEprc6zx"
       },
       "category": "Visuals & Shaders",
-      "description": "LOD distant terrain rendering far beyond normal render distance. Disable on lower-end PCs if needed."
+      "description": "LOD distant terrain rendering far beyond normal render distance. Disable on lower-end PCs if needed.",
+      "descriptions": {
+        "pl_pl": "Renderowanie odległego terenu (LOD) daleko poza zwykłym zasięgiem. Wyłącz na słabszych PC."
+      }
     },
     {
       "id": "dungeoncrawl",
@@ -590,7 +599,10 @@
         "versionId": "5sIPA1To"
       },
       "category": "Maps & HUD",
-      "description": "Recipe & item browser with crafting trees."
+      "description": "Recipe & item browser with crafting trees.",
+      "descriptions": {
+        "pl_pl": "Przeglądarka receptur i przedmiotów z drzewkami craftingu."
+      }
     },
     {
       "id": "farmersdelight",
@@ -630,7 +642,10 @@
         "versionId": "x7kQWVju"
       },
       "category": "Performance & Privacy",
-      "description": "Significantly reduces Minecraft RAM usage."
+      "description": "Significantly reduces Minecraft RAM usage.",
+      "descriptions": {
+        "pl_pl": "Znacznie zmniejsza zużycie pamięci RAM przez Minecrafta."
+      }
     },
     {
       "id": "geckolib",
@@ -727,7 +742,10 @@
         "versionId": "Uz31qV9J"
       },
       "category": "QoL & Inventory",
-      "description": "One-click middle-mouse inventory and container sorting."
+      "description": "One-click middle-mouse inventory and container sorting.",
+      "descriptions": {
+        "pl_pl": "Sortowanie ekwipunku i skrzyń jednym kliknięciem środkowego przycisku myszy."
+      }
     },
     {
       "id": "iris",
@@ -749,6 +767,9 @@
       },
       "category": "Visuals & Shaders",
       "description": "Shader pack support for Minecraft (requires Sodium).",
+      "descriptions": {
+        "pl_pl": "Obsługa paczek shaderów w Minecrafcie (wymaga Sodium)."
+      },
       "requires": [
         "sodium"
       ]
@@ -772,7 +793,10 @@
         "versionId": "bOIG2u1l"
       },
       "category": "Visuals & Shaders",
-      "description": "Dynamic lighting for held torches, lanterns, and glowing entities."
+      "description": "Dynamic lighting for held torches, lanterns, and glowing entities.",
+      "descriptions": {
+        "pl_pl": "Dynamiczne oświetlenie dla trzymanych pochodni, latarni i świecących bytów."
+      }
     },
     {
       "id": "lithium",
@@ -793,7 +817,10 @@
         "versionId": "DDUrRVCA"
       },
       "category": "Performance & Privacy",
-      "description": "General game physics, AI, and tick performance optimizations."
+      "description": "General game physics, AI, and tick performance optimizations.",
+      "descriptions": {
+        "pl_pl": "Ogólna optymalizacja fizyki gry, AI mobów oraz wydajności ticków."
+      }
     },
     {
       "id": "lithostitched",
@@ -852,7 +879,10 @@
         "versionId": "9I21YYxf"
       },
       "category": "QoL & Inventory",
-      "description": "Drag-to-craft, wheel scrolling, and faster inventory item moving."
+      "description": "Drag-to-craft, wheel scrolling, and faster inventory item moving.",
+      "descriptions": {
+        "pl_pl": "Przeciąganie w craftingu, kółko myszy i szybsze przenoszenie przedmiotów."
+      }
     },
     {
       "id": "nochatreports",
@@ -873,7 +903,10 @@
         "versionId": "ZV8eL55E"
       },
       "category": "Performance & Privacy",
-      "description": "Disables chat cryptographic signing indicators and report prompts."
+      "description": "Disables chat cryptographic signing indicators and report prompts.",
+      "descriptions": {
+        "pl_pl": "Wyłącza wskaźniki podpisywania czatu i monity o zgłaszaniu wiadomości."
+      }
     },
     {
       "id": "oc2r",
@@ -911,7 +944,10 @@
         "versionId": "byiGSVuQ"
       },
       "category": "Visuals & Shaders",
-      "description": "Smooth configurable camera zoom keybind."
+      "description": "Smooth configurable camera zoom keybind.",
+      "descriptions": {
+        "pl_pl": "Płynne, konfigurowalne przybliżenie kamery pod klawiszem."
+      }
     },
     {
       "id": "owo",
@@ -1046,7 +1082,10 @@
         "versionId": "uMOpc5uV"
       },
       "category": "Visuals & Shaders",
-      "description": "Modern rendering engine for much higher FPS (required if Iris Shaders is enabled)."
+      "description": "Modern rendering engine for much higher FPS (required if Iris Shaders is enabled).",
+      "descriptions": {
+        "pl_pl": "Nowoczesny silnik renderowania dający znacznie więcej FPS (wymagany dla Iris Shaders)."
+      }
     },
     {
       "id": "sophisticatedbackpacks",
@@ -1276,7 +1315,10 @@
         "versionId": "1MZXi2LH"
       },
       "category": "Maps & HUD",
-      "description": "HUD tooltip showing the block or entity you are looking at."
+      "description": "HUD tooltip showing the block or entity you are looking at.",
+      "descriptions": {
+        "pl_pl": "Podpowiedź na ekranie pokazująca blok lub byt, na który patrzysz."
+      }
     },
     {
       "id": "wunderlib",
@@ -1316,7 +1358,10 @@
         "versionId": "irjR7dHk"
       },
       "category": "Maps & HUD",
-      "description": "In-game corner minimap with waypoints."
+      "description": "In-game corner minimap with waypoints.",
+      "descriptions": {
+        "pl_pl": "Minimapa w rogu ekranu z punktami nawigacyjnymi (waypointami)."
+      }
     },
     {
       "id": "xaeroworldmap",
@@ -1337,7 +1382,10 @@
         "versionId": "SnQ4SoDe"
       },
       "category": "Maps & HUD",
-      "description": "Fullscreen explorable world map (integrates with Xaero's Minimap)."
+      "description": "Fullscreen explorable world map (integrates with Xaero's Minimap).",
+      "descriptions": {
+        "pl_pl": "Pełnoekranowa mapa odkrytego świata (współpracuje z Xaero's Minimap)."
+      }
     },
     {
       "id": "yet_another_config_lib_v3",

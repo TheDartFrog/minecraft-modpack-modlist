@@ -62,6 +62,10 @@ jobs:
               assert mid not in seen_ids, f"Duplicate id: {mid}"
               assert fn not in seen_files, f"Duplicate filename: {fn}"
               assert m["side"] in ("both", "client", "server"), f"Invalid side: {m['side']}"
+              if "descriptions" in m and m["descriptions"] is not None:
+                  assert isinstance(m["descriptions"], dict), f"Invalid descriptions on {mid}"
+                  for lk, lv in m["descriptions"].items():
+                      assert isinstance(lk, str) and lk.strip() and isinstance(lv, str) and lv.strip(), f"Invalid descriptions entry on {mid}"
               seen_ids.add(mid)
               seen_files.add(fn)
               by_id[mid] = m

@@ -2,7 +2,7 @@
 
 Live repository for **Create Aero :3** (`Minecraft 1.21.1` / `NeoForge 21.1.268`):
 - **Manifest URL:** `https://raw.githubusercontent.com/TheDartFrog/minecraft-modpack-modlist/main/manifest.json`
-- **Drop-In Updater JAR:** [`updater/`](updater/) *(download `modpack-updater-1.1.0.jar` and place it in your `mods/` folder)*
+- **Drop-In Updater JAR:** [`updater/`](updater/) *(download `modpack-updater-1.3.0.jar` and place it in your `mods/` folder)*
 
 ## Player & Server Setup
 
